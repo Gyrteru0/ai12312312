@@ -1,0 +1,89 @@
+{
+  "n": 5,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "tasks": [
+    "affine",
+    "smooth_additive",
+    "interaction",
+    "rotated_ridge",
+    "multiscale",
+    "negative_control"
+  ],
+  "split": {
+    "train": 5000,
+    "val": 1000,
+    "test": 5000
+  },
+  "steps": 12,
+  "alpha": 0.1,
+  "models": [
+    {
+      "kernel": "TPS",
+      "radii": [
+        0.5,
+        1.2,
+        2.0
+      ],
+      "parameterization": "A0",
+      "dtype": "fp64"
+    },
+    {
+      "kernel": "TPS",
+      "radii": [
+        0.5,
+        1.2,
+        2.0
+      ],
+      "parameterization": "Q1",
+      "dtype": "fp64"
+    },
+    {
+      "kernel": "TPS",
+      "radii": [
+        0.5,
+        1.2,
+        2.0
+      ],
+      "parameterization": "Q2",
+      "dtype": "fp64"
+    },
+    {
+      "kernel": "SoftTPS",
+      "epsilon": 0.1,
+      "radii": [
+        0.5,
+        1.2,
+        2.0
+      ],
+      "parameterization": "Q2",
+      "dtype": "fp64"
+    },
+    {
+      "kernel": "TPS",
+      "radii": [
+        0.5,
+        1.2,
+        2.0
+      ],
+      "parameterization": "QW",
+      "dtype": "fp64"
+    },
+    {
+      "kernel": "SoftTPS",
+      "radii": [
+        0.5,
+        1.2,
+        2.0
+      ],
+      "parameterization": "QW",
+      "dtype": "fp64",
+      "epsilon": 0.1
+    }
+  ]
+}
